@@ -644,15 +644,15 @@
     "workflow": "Test latest Etherpad"
   },
   {
-    "success": false,
-    "status": "failed",
+    "success": true,
+    "status": "success",
     "plugin": "ep_discordauth",
     "node": "24",
     "etherpadVersion": "3.3.22",
     "etherpadStarted": true,
     "etherpadStartup": "success",
-    "backendTests": "cancelled",
-    "vitest": "skipped",
+    "backendTests": "success",
+    "vitest": "success",
     "backendTestsFailedCount": 31,
     "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
