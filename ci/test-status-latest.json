@@ -51,7 +51,7 @@
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 1,
+    "backendTestsFailedCount": 0,
     "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
@@ -70,15 +70,15 @@
     "workflow": "Test latest Etherpad"
   },
   {
-    "success": false,
-    "status": "failed",
+    "success": true,
+    "status": "success",
     "plugin": "ep_ai_mcp",
     "node": "24",
     "etherpadVersion": "3.3.22",
-    "etherpadStarted": false,
-    "etherpadStartup": "skipped",
-    "backendTests": "skipped",
-    "vitest": "skipped",
+    "etherpadStarted": true,
+    "etherpadStartup": "success",
+    "backendTests": "success",
+    "vitest": "success",
     "backendTestsFailedCount": 0,
     "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
@@ -784,15 +784,15 @@
     "workflow": "Test latest Etherpad"
   },
   {
-    "success": false,
-    "status": "failed",
+    "success": true,
+    "status": "success",
     "plugin": "ep_fileupload_aws",
     "node": "24",
     "etherpadVersion": "3.3.22",
-    "etherpadStarted": false,
-    "etherpadStartup": "skipped",
-    "backendTests": "skipped",
-    "vitest": "skipped",
+    "etherpadStarted": true,
+    "etherpadStartup": "success",
+    "backendTests": "success",
+    "vitest": "success",
     "backendTestsFailedCount": 0,
     "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
