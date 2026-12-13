@@ -275,7 +275,7 @@
     "etherpadStartup": "success",
     "backendTests": "success",
     "vitest": "success",
-    "backendTestsFailedCount": 11,
+    "backendTestsFailedCount": 12,
     "vitestFailedCount": 0,
     "workflow": "Test latest Etherpad"
   },
